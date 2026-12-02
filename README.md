@@ -6,9 +6,11 @@
   </p>
 
   <p>
+    <!--
     <a href="https://jazz-portfolio-eight.vercel.app">
       <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
     </a>
+    -->
     <a href="https://www.linkedin.com/in/jazzer-ong-6153992a4">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
     </a>
