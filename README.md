@@ -26,6 +26,8 @@
     </a>
     <a href="https://www.instagram.com/jazzer_ong?psln=NTFzcmFkazVwdzUz">
       <img src="https://img.shields.io/badge/Instagram-jazzer__ong-E4405F?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Chongk3y&label=Profile%20Views&color=1E293B&style=flat-square" alt="Profile Views" />
   </p>
 </div>
 
@@ -59,7 +61,7 @@ I am a **Computer Science graduate** specializing in **Front-End Development** a
 | **Design & Prototyping** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-6366F1?style=flat-square) ![Wireframing](https://img.shields.io/badge/Wireframing-4F46E5?style=flat-square) ![Prototyping](https://img.shields.io/badge/Prototyping-4338CA?style=flat-square) |
 | **Databases** | ![SQL](https://img.shields.io/badge/SQL-0284C7?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3ECF8E) |
 | **AI Tools** | ![Antigravity](https://img.shields.io/badge/Antigravity-0F172A?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Grok](https://img.shields.io/badge/Grok-18181B?style=flat-square) ![Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white) |
-| **Productivity** | ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat-square) ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square) ![Google Docs](https://img.shields.io/badge/Google_Docs-4285F4?style=flat-square&logo=googledocs&logoColor=white) |
+| **Productivity & Collaboration** | ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white) ![Basecamp](https://img.shields.io/badge/Basecamp-1D2D35?style=flat-square&logo=basecamp&logoColor=1DCE73) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) ![Zoom](https://img.shields.io/badge/Zoom-0B5CFF?style=flat-square&logo=zoom&logoColor=white) ![Google Meet](https://img.shields.io/badge/Google_Meet-00897B?style=flat-square&logo=googlemeet&logoColor=white) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square) ![Google Docs](https://img.shields.io/badge/Google_Docs-4285F4?style=flat-square&logo=googledocs&logoColor=white) |
 
 ---
 
